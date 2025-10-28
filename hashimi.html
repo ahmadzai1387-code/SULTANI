@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تایپ‌نواز: چالش دری و پشتو</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>تایپ‌نواز</h1>
+        <p>چالش تایپ دری و پشتو</p>
+    </header>
+
+    <main>
+        <!-- منوی اصلی -->
+        <section id="menu" class="menu-screen">
+            <h2>آماده‌اید؟</h2>
+            <div class="settings">
+                <label for="language">زبان را انتخاب کنید:</label>
+                <select id="language">
+                    <option value="dari">دری</option>
+                    <option value="pashto">پشتو</option>
+                </select>
+            </div>
+            <button id="start-button">شروع بازی</button>
+            <p id="loading-message" style="color: #f39c12; display: none;">در حال بارگذاری کلمات...</p>
+        </section>
+
+        <!-- صفحه بازی -->
+        <section id="game-container" class="game-screen hidden">
+            <div class="game-info">
+                <div class="info-item">امتیاز: <span id="score">0</span></div>
+                <div class="info-item">جان: <span id="lives">❤️❤️❤️</span></div>
+                <div class="info-item">سرعت: <span id="speed">1.0x</span></div>
+            </div>
+            <div id="game-area">
+                <!-- کلمات در اینجا نمایش داده می‌شوند -->
+            </div>
+            <input type="text" id="word-input" placeholder="اینجا تایپ کنید..." autocomplete="off" autofocus>
+        </section>
+
+        <!-- صفحه پایان بازی -->
+        <section id="game-over" class="menu-screen hidden">
+            <h2>بازی تمام شد!</h2>
+            <p>امتیاز نهایی شما: <span id="final-score">0</span></p>
+            <button id="restart-button">بازی دوباره</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
